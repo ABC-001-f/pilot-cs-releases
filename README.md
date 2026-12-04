@@ -9,7 +9,7 @@ Each version is a [release](../../releases) with these files:
 
 | File | For |
 |---|---|
-| `PILOT-CS-<version>-setup.exe` | Windows 10/11, 64-bit — recommended |
+| `PILOT-CS-Setup-<version>.exe` | Windows 10/11, 64-bit — recommended |
 | `PILOT-CS-<version>.msi` | Windows, for IT departments and managed installs |
 | `PILOT-CS-<version>-windows-portable.zip` | Windows, unzip and run |
 | `PILOT-CS-<version>-x86_64.AppImage` | Linux x86-64, glibc 2.35+ |
